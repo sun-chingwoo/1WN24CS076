@@ -1,6 +1,3 @@
----
-
----
 ## AI LAB 
 
 | Name           | USN        |
